@@ -2,9 +2,9 @@
 
 The funniest one-line apology a smart speaker gives its owner after mishearing them, written by a small Python program for the make.fun bounty "Sorry, I Heard That Wrong".
 
-![Bounty](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729.svg)
-![Rank](https://make.fun/xsrazy/makefun-sorry-heard-wrong/rank.svg)
-![Reward](https://make.fun/xsrazy/makefun-sorry-heard-wrong/reward.svg)
+[![make.fun · u-kiencx-sorry-i-heard-that-wrong-1858c729](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-sorry-i-heard-that-wrong-1858c729)
+[![rank](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729/xsrazy/makefun-sorry-heard-wrong/rank.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-sorry-i-heard-that-wrong-1858c729)
+[![reward](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729/xsrazy/makefun-sorry-heard-wrong/reward.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-sorry-i-heard-that-wrong-1858c729)
 
 ## Run it
 
