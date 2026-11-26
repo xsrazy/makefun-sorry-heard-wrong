@@ -8,7 +8,7 @@ CANDIDATES (judged on humour first, then freshness, device voice, tightness):
 
 1. "Sorry. You said 'play something relaxing.' I heard 'wake the baby.'
    I have apologised to the baby. It did not accept."
-   (119 chars) WINNER. The undercut "It did not accept" lands late and
+   (117 chars) WINNER. The undercut "It did not accept" lands late and
    sharp, the mishearing is fresh (not a song title or a name), and the
    speaker apologising to the baby sells the device voice.
 
@@ -49,7 +49,7 @@ WHY IT WINS, HEAD TO HEAD:
   from a smart speaker before.
 - Device voice: "I have apologised to the baby" is exactly how a
   literal-minded speaker would report its own damage control.
-- Tightness: 119 of 140 characters, every word earns its place, and the
+- Tightness: 117 of 140 characters, every word earns its place, and the
   last sentence is the shortest, which is where a punchline belongs.
 
 The entry text is a single constant. It is never built from parts at
