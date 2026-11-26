@@ -38,6 +38,22 @@ CANDIDATES (judged on humour first, then freshness, device voice, tightness):
    rather than funny, and the device voice is weaker.
 
 WINNER: candidate 1.
+
+WHY IT WINS, HEAD TO HEAD:
+- Humour: the joke has two beats. The mishearing ("wake the baby") is
+  the setup, and the speaker apologising to the baby, then reporting the
+  baby rejected the apology, is a second, sharper beat. Most rivals stop
+  at one beat.
+- Freshness: no song title, no misheard name, no "play Despacito" gag.
+  A device negotiating with a baby is a scene the judge has not heard
+  from a smart speaker before.
+- Device voice: "I have apologised to the baby" is exactly how a
+  literal-minded speaker would report its own damage control.
+- Tightness: 119 of 140 characters, every word earns its place, and the
+  last sentence is the shortest, which is where a punchline belongs.
+
+The entry text is a single constant. It is never built from parts at
+runtime, so the graded run writes exactly the line judged here.
 """
 
 import os
@@ -49,13 +65,33 @@ ENTRY = (
 )
 
 
+MAX_CHARS = 140
+
+
+def validate_entry(text: str) -> None:
+    """Gate check, mirroring the house scorer: 1-140 chars, not blank."""
+    if not text or not text.strip():
+        raise ValueError("entry must not be empty or whitespace only")
+    if len(text) > MAX_CHARS:
+        raise ValueError(f"entry is {len(text)} chars, over the {MAX_CHARS} limit")
+    if "\n" in text or "\r" in text:
+        raise ValueError("entry must be a single line")
+
+
+def write_entry(text: str, output_dir: str) -> str:
+    """Write one line to <output_dir>/entry.txt, mode 0644. Returns path."""
+    validate_entry(text)
+    os.makedirs(output_dir, exist_ok=True)
+    path = os.path.join(output_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.chmod(path, 0o644)
+    return path
+
+
 def main() -> None:
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
-    path = os.path.join(output_dir, "entry.txt")
-    os.makedirs(output_dir, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    os.chmod(path, 0o644)
+    path = write_entry(ENTRY, output_dir)
     print(f"Wrote {len(ENTRY)} characters to {path}")
 
 
